@@ -1,0 +1,1 @@
+export const getFinancialData = (req, res) => res.json({ message: "Finance endpoint" });

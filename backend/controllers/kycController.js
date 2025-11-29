@@ -1,0 +1,1 @@
+export const verifyKYC = (req, res) => res.json({ message: "KYC verify" });
